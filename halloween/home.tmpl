@@ -77,7 +77,7 @@
 {{end}}
 
 {{define "listeners"}}
-    <span id="listener-count"> {{.}} </span>
+    There are currently <span class="has-text-weight-medium">{{Status.Listeners}}</span> listeners spooked by <span class="has-text-weight-medium">{{Status.User.DJ.Name}}'s</span> stream.
 {{end}}
 
 {{define "footer"}}
@@ -93,8 +93,8 @@
     </button>
 </div>
 <div class="cell box is-col-span-11 is-flex is-align-items-center is-col-span-8-mobile p-2 m-0">
-    <div class="m-0">
-        There are currently <span class="has-text-weight-medium">{{Status.Listeners}}</span> listeners spooked by <span class="has-text-weight-medium">{{Status.User.DJ.Name}}'s</span> stream.
+    <div class="m-0" sse-swap="listeners">
+        {{template "listeners" .Listeners}}
     </div>
     <div class="buttons ml-auto" hx-preserve>
         <input type="checkbox" id="stream-state" class="is-hidden">
