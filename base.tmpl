@@ -92,7 +92,7 @@
                                     {{range PublicThemes}}
                                         <div class="cell">
                                             <label class="radio button">
-                                                <input type="radio" name="theme" value="{{.Name}}" {{if eq .Name $.Theme}}checked{{end}}>
+                                                <input type="radio" name="theme" value="{{.Name}}" {{if eq .Name $.CookieTheme}}checked{{end}}>
                                                 {{.DisplayName}}
                                             </label>
                                         </div>
