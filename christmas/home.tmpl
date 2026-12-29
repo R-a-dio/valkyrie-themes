@@ -86,9 +86,9 @@
 {{define "info-above-np"}}
 <!--<div class="cell box is-col-span-1 is-flex is-align-items-center p-2 m-0">-->
     <!--<img src="/assets/images/logotitle_2.png" alt="r/a/dio">-->
-    <button id="is-col-span-1- is-flex p-2 m-0 stream-play-pause-container" class="button is-small">
+    <button id="stream-play-pause" data-play-pause-text-id="play-pause-text" class="button is-small is-col-span-1 is-flex p-2 m-0">
         <span class="icon-wrapper"></span>
-        <label for="stream-state" id="stream-play-pause" style="position:relative;top:-1px;">
+        <label id="play-pause-text" for="stream-state" style="position:relative;top:-1px;cursor:pointer;">
             Start stream
         </label>
     </button>
