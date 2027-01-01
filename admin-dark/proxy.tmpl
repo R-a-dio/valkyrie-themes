@@ -2,6 +2,7 @@
 <section class="section">
     <div class="container">
         <h2 class="title has-text-centered">Sources</h2>
+        <div>Note: Kicking a source will prevent them from reconnecting for {{.KickTimeout.Minutes}} minutes!
         <form hx-push-url="false" hx-target="#content">
             {{.CSRFTokenInput}}
             {{range $mount, $sources := .Sources}}
